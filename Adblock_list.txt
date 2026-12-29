@@ -3,7 +3,7 @@
 ! Version: 000000000001
 ! Title: AdBlockList
 ! Expires: 1 days (update frequency)
-! Last modified: 12 Sep 2026 16:39 UTC
+! Last modified: 29 Dec 2026 23:41 UTC
 ! Homepage: https://github.com/Xaival/AdBlockList
 !
 ! Lista de filtros de Adblock Plus diseñada para luchar contra los anuncios, ventanas de cookies y mejoras esteticas
@@ -12,7 +12,6 @@
 ||dhtpre.com/assets/jquery/player.js
 ||ads.exosrv.com
 ||cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js$script,domain=lasaventurasderickymorty.blogspot.com|lasaventurasderickymorty2.blogspot.com
-
 ||cdnplaypro.com/assets/jquery/app0.js
 ||cloudvideo.tv/p5/videojs/plugins/videojs.hotkeys.min.js
 ||criptokio.com/wp-includes/js/jquery/jquery.min.js
@@ -145,7 +144,6 @@ crunchyroll.com###upsell-popup
 crunchyroll.com##.banner-wrapper
 crunchyroll.com##.game-banner-wrapper
 crunchyroll.com##div[data-role="opt-in-banner"]
-cuevana-3.wtf, vidcorntv.org##aside>a
 cuevana.pizza##a[rel="nofollow noreferrer noopener"]
 cuevana.pizza##.marquee-wrapper, .marquee-offset
 cuevana3-v2.wtf##aside .btn.snd
