@@ -3,7 +3,7 @@
 ! Version: 000000000001
 ! Title: AdBlockList
 ! Expires: 1 days (update frequency)
-! Last modified: 02 Jan 2027 09:01 UTC
+! Last modified: 02 Jan 2027 09:02 UTC
 ! Homepage: https://github.com/Xaival/AdBlockList
 !
 ! Lista de filtros de Adblock Plus diseñada para luchar contra los anuncios, ventanas de cookies y mejoras esteticas
@@ -19,7 +19,6 @@
 ||embedsb.com/js/mainmb.js
 ||fc-lc.xyz/nt.js
 ||pasfox.com/js/buscador/jquery.js
-||qontent.powvibeo.me
 ||repelisgooo.com/srv-pv/tag-1330047
 ||sbplay2.xyz/assets/jquery/jquery-3.1.min.js?type=mainstream
 ||sbplay2.xyz/js/mainpc.js
@@ -27,8 +26,6 @@
 ||tmail.io/js/nt.js
 ||www.pornhub.com/_xa/ads
 ||www.torlock.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
-||yuguaab.com/assets/jquery/p3anime.js?v=1.1
-||yuguaab.com/player/jw8/vast.js?v=32
 ||cursos.mejorcodigo.net/res/js/detector.js
 ||geeksforgeeks.org/wp-content/themes/iconic-one/js/gfg.min.js?ver=10.97
 ||rsc.lavanguardia.com/js/godo-didomix-v1000927.js
