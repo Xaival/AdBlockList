@@ -3,7 +3,7 @@
 ! Version: 000000000001
 ! Title: AdBlockList
 ! Expires: 1 days (update frequency)
-! Last modified: 02 Jan 2027 09:02 UTC
+! Last modified: 02 Jan 2027 09:04 UTC
 ! Homepage: https://github.com/Xaival/AdBlockList
 !
 ! Lista de filtros de Adblock Plus diseñada para luchar contra los anuncios, ventanas de cookies y mejoras esteticas
@@ -92,7 +92,6 @@ anadoludabugun.com.tr##.banner
 analdin.com###asg-video-0
 analdin.com##.footer-ads
 analdin.com##.na
-androi.pro###ez-cookie-dialog-wrapper
 animefenix.com##a[href="https://hentaini.com/"]
 animeflv.net##body > .FollowUs
 antena3.com, cadenaser.com##.ob-smartfeed-wrapper
@@ -143,12 +142,6 @@ crunchyroll.com##.game-banner-wrapper
 crunchyroll.com##div[data-role="opt-in-banner"]
 cuevana.pizza##a[rel="nofollow noreferrer noopener"]
 cuevana.pizza##.marquee-wrapper, .marquee-offset
-cuevana3-v2.wtf##aside .btn.snd
-cuevana3-v2.wtf##body > div:not([class])
-cuevana3-v2.wtf##.bd > .section.episodes:last-of-type
-cuevana3-v2.wtf##.tax-episodes article.post.single
-cuevana3-v2.wtf##.bd center, .bd article.single footer
-cuevana3-v2.wtf##.movies-template-default .post.single .post-thumbnail, .movies-template-default .post.single aside div, .movies-template-default .post.single aside ul
 cuevana3-v3.wtf##a.btn.snd
 cuevana3.io###mdl-ads
 cuevana3.me###mdl-help
